@@ -1,0 +1,30 @@
+@font-face {
+  font-family: "Lexend";
+  src: url("./assets/fonts/Lexend-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900; /* variable font range */
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Apply globally */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lexend", sans-serif;
+}
+/* FADE UP BASE */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* WHEN VISIBLE */
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}

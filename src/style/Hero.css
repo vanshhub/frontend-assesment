@@ -1,0 +1,140 @@
+.hero {
+  padding: 90px 0;
+}
+
+/* MAIN FLEX CONTAINER */
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* LEFT CONTENT */
+.hero-left {
+  flex: 1.2;
+}
+
+.hero-left h1 {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #0f172a;
+}
+
+.hero-left p {
+  margin: 22px 0 28px;
+  max-width: 520px;
+  line-height: 1.7;
+  color: #475569;
+}
+
+/* POINTS — FLEX (NOT GRID) */
+.hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 32px;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 34px;
+}
+
+.hero-points li {
+  width: calc(50% - 16px);
+  font-size: 14px;
+  color: #16a34a;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 18px;
+}
+
+/* RIGHT IMAGE */
+.hero-right {
+  flex: 1.1; /* slightly more space for image */
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+
+.hero-right img {
+  width: 110%;
+  max-width: 720px;   /* 👈 KEY CHANGE */
+  aspect-ratio: 1080 / 980; /* keeps figma proportion */
+  height: auto;
+}
+
+/* ================= BUTTON STYLES ================= */
+
+.btn-primary,
+.btn-secondary {
+  font-family: "Lexend", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 14px 26px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* PRIMARY */
+.btn-primary {
+  background: #0b63e5;
+  color: #fff;
+  border: none;
+  box-shadow: 0 10px 25px rgba(11, 99, 229, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(11, 99, 229, 0.45);
+}
+
+/* SECONDARY */
+.btn-secondary {
+  background: #F0F5FF;
+  color: #0b63e5;
+  border: none;
+}
+
+.btn-secondary:hover {
+  background: #eef2ff;
+  transform: translateY(-2px);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-left p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-right {
+    justify-content: center;
+  }
+
+  .hero-points li {
+    width: 100%;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}

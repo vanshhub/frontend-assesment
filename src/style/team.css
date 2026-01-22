@@ -1,0 +1,118 @@
+.team {
+  background: #FFFFFF;
+  padding: 120px 0;
+}
+
+.team-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+.team-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 80px;
+}
+
+.team-header h2 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #061C3D;
+  margin-bottom: 12px;
+}
+
+.team-header p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #64748b;
+}
+
+/* MEMBERS */
+.team-list {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+/* CARD */
+.team-card {
+  flex: 1;
+  max-width: 260px;
+  text-align: center;
+}
+
+.team-card img {
+  width: 100%;
+  
+  margin-bottom: 18px;
+}
+
+.team-card h3 {
+    text-align: left;
+  font-size: 18px;
+  color: #061C3D;
+  margin-bottom: 6px;
+}
+
+.team-card span {
+  float: left;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* IMAGE BACK COLORS */
+.team-card.green img {
+  background: #CFEBD1;
+}
+
+.team-card.purple img {
+  background: #E3D6FF;
+}
+
+.team-card.yellow img {
+  background: #FFE9BD;
+}
+
+.team-card.blue img {
+  background: #CEE0FA;
+}
+
+/* CONTROLS */
+.team-controls {
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.team-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  background: #F0F5FF;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.team-btn:hover {
+  background: #2563eb;
+  color: #fff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .team-list {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .team-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,0 +1,66 @@
+.companies {
+  background: #ffff;
+  padding: 40px 0;
+}
+
+.companies-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* LEFT TEXT */
+.companies-text h3 {
+  color: #061C3D;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.companies-text span {
+  color: #2563eb;
+  font-weight: 400;
+}
+
+/* LOGOS */
+.companies-logos {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.logo-box {
+  background: #fff;
+  padding: 18px 26px;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 120px;
+  min-height: 60px;
+}
+
+.logo-box img {
+  max-height: 30px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .companies-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .companies-logos {
+    justify-content: center;
+  }
+}

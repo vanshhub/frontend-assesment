@@ -1,0 +1,149 @@
+.footer {
+  background: #f8fafc;
+  padding-top: 80px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px 60px;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* BRAND */
+.footer-brand {
+  max-width: 260px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.brand img {
+  width: 36px;
+}
+
+.brand h3 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+/* MODE TOGGLE */
+.mode-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.toggle {
+  width: 38px;
+  height: 20px;
+  background: #2563eb;
+  border-radius: 999px;
+  position: relative;
+}
+
+.toggle-circle {
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 20px;
+}
+
+/* LINKS */
+.footer-links h4 {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.footer-links a {
+  display: block;
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 10px;
+  text-decoration: none;
+}
+
+.footer-links a.active {
+  color: #2563eb;
+}
+
+/* SOCIAL */
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-social img {
+  width: 100px;        /* adjust to match design */
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.25s ease;
+}
+
+.footer-social img:hover {
+  transform: translateY(-2px);
+}
+
+/* BOTTOM */
+.footer-bottom {
+  text-align: center;
+  padding: 20px 0;
+  border-top: 1px solid #e5e7eb;
+  font-size: 14px;
+  color: #64748b;
+}
+.footer-links :hover {
+  color: #0038b0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    justify-content: center;
+    text-align: center;
+  }
+    .brand{
+    justify-content: center;
+    }
+    .mode-toggle{
+    justify-content: center;
+    }
+  .footer-brand {
+    margin-bottom: 30px;
+  }
+  .footer-links {
+    text-align: left;
+  }
+
+  .footer-social {
+    align-items: center;
+  }
+
+}
